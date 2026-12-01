@@ -6,8 +6,8 @@
 class TaipConnect < Formula
   desc "Wire the hosted taip brain + context + taip-tools MCP servers into Claude Code"
   homepage "https://github.com/taip-ai/taip-agent"
-  url "https://registry.npmjs.org/taip-connect/-/taip-connect-0.35.0.tgz"
-  sha256 "4f21eca3ac0233ffc1e9f48b999656c2e3fa2d60f97fa275dbb9c0f1508e5677"
+  url "https://registry.npmjs.org/taip-connect/-/taip-connect-0.36.3.tgz"
+  sha256 "25d5b221a9fe3ed0e2ef27d552d00607ba5681e19441d52a8dc9634fd54205c1"
   license "UNLICENSED"
 
   depends_on "node" # Node >= 20 auto-installed as a dependency (SR-3)
